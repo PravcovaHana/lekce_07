@@ -15,7 +15,7 @@ class CalendarServiceTest {
     private final CalendarService calendarService = new CalendarService();
 
     @Test
-    void testChristmas() {
+    void testtChristmas() {
         assertAll(
                 () -> assertEquals(LocalDate.of(1960, 12, 24), calendarService.christmas(1960).getFirstDay()),
                 () -> assertEquals(LocalDate.of(1990, 12, 24), calendarService.christmas(1990).getFirstDay()),
